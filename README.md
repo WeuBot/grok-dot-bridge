@@ -1,3 +1,10 @@
+> [!WARNING]
+> **Archived / 已归档（只读）**
+>
+> This repository is archived and no longer actively maintained. It preserves the sanitized v17 ChatGPT Sites + D1 source snapshot for historical reference only; its bridge capabilities have been superseded by a lighter standalone Cloudflare Workers + SQLite Durable Object architecture.
+>
+> 本仓库已归档为只读状态，不再继续维护。此处仅保留早期基于 ChatGPT Sites + D1 的 v17 脱敏源码快照供参考，相关事件桥接与多节点唤醒能力已由更轻量的独立 Cloudflare Workers + SQLite Durable Object 架构替代。
+
 # Grok → dot event bridge
 
 MCP event bridge with D1 persistence, authenticated owner console, signed event subscriptions, a limited Grok MCP endpoint, and an asynchronous reply outbox.
